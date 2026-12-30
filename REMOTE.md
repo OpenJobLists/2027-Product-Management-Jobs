@@ -1,14 +1,14 @@
 # 2027 US Product Management Jobs & Internships: Remote (US)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/49%20US%20Jobs-2563EB?style=for-the-badge" alt="49 US Jobs">
+  <img src="https://img.shields.io/badge/51%20US%20Jobs-2563EB?style=for-the-badge" alt="51 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-Product-Management-Jobs&utm_source=github&utm_medium=subpage_badge&utm_campaign=2027-Product-Management-Jobs&utm_content=remote">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
   </a>
 </p>
 
-[Back to 2027 US Product Management Jobs & Internships](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:25 UTC*
+[Back to 2027 US Product Management Jobs & Internships](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:34 UTC*
 
 ---
 
@@ -31,6 +31,7 @@
 | <strong>Onebrief</strong> | Staff Product Manager | United States (Remote) | $205k–$230k | <a href="https://jobs.ashbyhq.com/onebrief/b57402f5-e29d-4d41-8c3e-15a6eadb58ad/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 27d |
 | <strong>K Id</strong> | Product Manager, Consumer | United States (Remote) | - | <a href="https://jobs.ashbyhq.com/k-ID/ee33d3fc-64f3-401e-814b-c803f10c73a0/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 28d |
 | <strong>Lambda</strong> | Senior Technical Program Manager - Data Center Infrastructure Delivery | Remote, US | $214k–$284k | <a href="https://jobs.ashbyhq.com/Lambda/9a8b0df2-63e0-4641-9503-59f56fbe195e/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 28d |
+| <strong>ARB Interactive</strong> | Head of Predictions | United States (Remote) | - | <a href="https://jobs.ashbyhq.com/arb-interactive/fef4f7fa-8816-4932-8c45-ac2cac615877/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 29d |
 | <strong>Junipersquare</strong> | Senior Product Manager, GPX | United States (Remote) | - | <a href="https://jobs.ashbyhq.com/junipersquare/001c1727-ca24-4a8e-beaa-2fd9e5df1d21/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 29d |
 | <strong>Meridianlink</strong> | Sr. Product Manager - Task Automation (FinTech) | Remote, US | $115k–$195k | <a href="https://jobs.ashbyhq.com/meridianlink/c245c95a-9249-4733-ae37-279cd267efb6/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 29d |
 | <a href="https://cohere.com"><strong>Cohere</strong></a> | Technical Program Manager, Model Delivery | San Francisco, CA +2 (Remote) | $155k–$250k | <a href="https://jobs.ashbyhq.com/cohere/d24de9b2-35b6-456a-843e-a9e01d2facf2/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 32d |
@@ -61,6 +62,7 @@
 | <strong>Kong</strong> | Product Manager, Billing (Senior Staff) | New York, NY (Remote) | $160k–$230k | <a href="https://jobs.ashbyhq.com/kong/597a9e92-3ddf-43e4-9121-07fd9d6a6312/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 82d |
 | <strong>Greatquestion</strong> | Product Manager | Remote, US | - | <a href="https://jobs.ashbyhq.com/greatquestion/7df8c66f-251b-49a3-b878-436ee236105d/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 83d |
 | <strong>Fluidstack</strong> | Technical Program Manager, Electrical Equipment | New York, NY +3 (Remote) | $155k–$200k | <a href="https://jobs.ashbyhq.com/fluidstack/124dec2b-1d70-40ea-b97b-f755ba023281/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 86d |
+| <strong>Njstateofficeofinnovation</strong> | Director of Product (InnovateNJ) | Trenton, NJ (Remote) | - | <a href="https://jobs.lever.co/NJStateOfficeofInnovation/fe999809-640b-4637-93df-59b31c3e9cc1"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 89d |
 | <strong>Haydenai</strong> | Principal Technical Program Manager, Hardware | San Francisco, CA (Remote) | $214k–$278k | <a href="https://jobs.ashbyhq.com/haydenai/d8c05009-4bf4-4d17-8ea4-e33cc5ffedb1/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 90d |
 | <strong>Finquery</strong> | Director of Product Design | Remote, US | $180k–$200k | <a href="https://jobs.lever.co/finquery/7505539c-eb98-49a9-9dfb-d76b93b95357"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 98d |
 | <strong>Kong</strong> | Staff Product Manager, AI Management | Washington (Remote) | - | <a href="https://jobs.ashbyhq.com/kong/f76de596-c105-4e6a-b642-b87e13409424/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 104d |
